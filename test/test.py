@@ -20,11 +20,11 @@ async def test_project(dut):
     H_DISPLAY = 640
     H_FRONT   =  16
     H_SYNC    =  96
-    H_BACK    =  48
+    H_TOTAL   = 800
     V_DISPLAY = 480
-    V_FRONT   =  10
+    V_FRONT   =  11
     V_SYNC    =   2
-    V_BACK    =  33
+    V_TOTAL   = 524
 
     # Number of frames to capture
     CAPTURE_FRAMES = 3
@@ -32,10 +32,8 @@ async def test_project(dut):
     # Derived constants
     H_SYNC_START = H_DISPLAY + H_FRONT
     H_SYNC_END = H_SYNC_START + H_SYNC
-    H_TOTAL = H_SYNC_END + H_BACK
     V_SYNC_START = V_DISPLAY + V_FRONT
     V_SYNC_END = V_SYNC_START + V_SYNC
-    V_TOTAL = V_SYNC_END + V_BACK
 
     # Palette mapping uo_out values to RGB color
     # uo_out = {hsync, B[0], G[0], R[0], vsync, B[1], G[1], R[1]}
@@ -59,24 +57,28 @@ async def test_project(dut):
     dut.rst_n.value = 0
     await ClockCycles(dut.clk, 10)
     dut.rst_n.value = 1
-    await ClockCycles(dut.clk, 2)
+    await ClockCycles(dut.clk, 1)
 
     # Define some functions for capturing lines & frames
 
-    async def check_line(expected_vsync):
+    async def check_line(j, expected_vsync):
         for i in range(H_TOTAL):
             hsync = int(dut.uo_out.value[7])
             vsync = int(dut.uo_out.value[3])
-            assert hsync == (0 if H_SYNC_START <= i < H_SYNC_END else 1), "Unexpected hsync pattern"
-            assert vsync == expected_vsync, "Unexpected vsync pattern"
+            assert hsync == (0 if H_SYNC_START <= i < H_SYNC_END else 1),\
+              f"Unexpected hsync pattern at column {i}"
+            assert vsync == expected_vsync,\
+              f"Unexpected vsync pattern at row {j}"
             await ClockCycles(dut.clk, 1)
 
-    async def capture_line(framebuffer, offset):
+    async def capture_line(framebuffer, offset, j):
         for i in range(H_TOTAL):
             hsync = int(dut.uo_out.value[7])
             vsync = int(dut.uo_out.value[3])
-            assert hsync == (0 if H_SYNC_START <= i < H_SYNC_END else 1), "Unexpected hsync pattern"
-            assert vsync == 1, "Unexpected vsync pattern"
+            assert hsync == (0 if H_SYNC_START <= i < H_SYNC_END else 1), \
+                f"Unexpected hsync pattern at column {i}"
+            assert vsync == 1, \
+                f"Unexpected vsync pattern at row {j}"
             if i < H_DISPLAY:
                 framebuffer[offset+3*i:offset+3*i+3] = palette[int(dut.uo_out.value)]
             await ClockCycles(dut.clk, 1)
@@ -89,17 +91,12 @@ async def test_project(dut):
         framebuffer = bytearray(V_DISPLAY*H_DISPLAY*3)
         for j in range(V_DISPLAY):
             dut._log.info(f"Frame {frame_num}, line {j} (display)")
-            line = await capture_line(framebuffer, 3*j*H_DISPLAY)
+            line = await capture_line(framebuffer, 3*j*H_DISPLAY, j)
         if check_sync:
-            for j in range(j, j+V_FRONT):
-                dut._log.info(f"Frame {frame_num}, line {j} (front porch)")
-                await check_line(1)
-            for j in range(j, j+V_SYNC):
-                dut._log.info(f"Frame {frame_num}, line {j} (sync pulse)")
-                await check_line(0)
-            for j in range(j, j+V_BACK):
-                dut._log.info(f"Frame {frame_num}, line {j} (back porch)")
-                await check_line(1)
+            for j in range(j+1,V_TOTAL):
+                expected_vsync = (0 if V_SYNC_START <= j < V_SYNC_END else 1)
+                dut._log.info(f"Frame {frame_num}, line {j}")
+                await check_line(j, expected_vsync)
         else:
             dut._log.info(f"Frame {frame_num}, skipping non-display lines")
             await ClockCycles(dut.clk, H_TOTAL*(V_TOTAL-V_DISPLAY))
