@@ -1,10 +1,10 @@
 # Tiny Tapeout project information
 project:
-  title:        "flappy-square"      # Project title
-  author:       "Gergo Erdi"      # Your name
+  title:        "flappy-square"
+  author:       "Gergo Erdi"
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "Flappy Square"      # One line description of what your project does
-  language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  description:  "Flappy Bird? More like Crappy Bird amirite"
+  language:     "Clash"
   clock_hz:     25175000 
 
   # How many tiles your design occupies? A single tile is about 340x160 uM.
