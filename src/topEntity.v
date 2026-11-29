@@ -55,42 +55,51 @@ module topEntity
   wire [23:0] c$case_alt_2;
   wire [23:0] c$case_alt_3;
   wire [23:0] c$case_alt_4;
-  // src/FlappySquare.hs:77:1-4
+  // src/FlappySquare.hs:81:1-4
   wire [5:0] offset;
-  // src/FlappySquare.hs:77:1-4
+  // src/FlappySquare.hs:81:1-4
   wire [8:0] bottom;
-  // src/FlappySquare.hs:77:1-4
+  // src/FlappySquare.hs:81:1-4
   wire [8:0] x1;
-  // src/FlappySquare.hs:77:1-4
+  // src/FlappySquare.hs:81:1-4
   wire [8:0] top;
-  // src/FlappySquare.hs:66:1-6
+  // src/FlappySquare.hs:70:1-6
   wire signed [31:0] c$ds5_app_arg;
   wire [10:0] z;
   wire [9:0] result_1;
-  // src/FlappySquare.hs:66:1-6
+  // src/FlappySquare.hs:70:1-6
   wire [7:0] c$ds6_case_alt;
-  // src/FlappySquare.hs:66:1-6
+  // src/FlappySquare.hs:70:1-6
   wire [17:0] c$ds7_case_alt;
   wire [23:0] result_2;
-  // src/FlappySquare.hs:66:1-6
+  // src/FlappySquare.hs:70:1-6
   wire [9:0] ds5;
-  // src/FlappySquare.hs:66:1-6
+  // src/FlappySquare.hs:70:1-6
   wire [7:0] b;
-  // src/FlappySquare.hs:66:1-6
+  // src/FlappySquare.hs:70:1-6
   wire [17:0] ds7;
-  // src/FlappySquare.hs:77:1-4
-  wire signed [9:0] x1_0;
-  // src/FlappySquare.hs:77:1-4
-  wire signed [31:0] c$x1_app_arg;
-  wire [23:0] result_3;
-  wire [26:0] result_4;
+  wire  c$case_alt_5;
+  wire  c$case_alt_6;
+  // src/FlappySquare.hs:81:1-4
+  wire signed [15:0] y;
+  // src/FlappySquare.hs:81:1-4
+  wire signed [15:0] \x# ;
+  wire signed [15:0] result_3;
+  // src/FlappySquare.hs:81:1-4
+  wire signed [15:0] c$x1_app_arg;
+  // src/FlappySquare.hs:81:1-4
+  wire signed [31:0] wild3;
+  // src/FlappySquare.hs:81:1-4
+  wire signed [31:0] c$wild3_app_arg;
+  wire [23:0] result_4;
+  wire [26:0] result_5;
   // src/RetroClash/VGA640x480.hs:(62,1)-(66,17)
   wire  b_0;
   wire signed [31:0] c$case_scrut;
   reg  c$app_arg_5;
   wire signed [31:0] c$case_scrut_0;
   reg  c$app_arg_6;
-  wire [27:0] result_5;
+  wire [27:0] result_6;
   // src/FlappySquare/Circuit.hs:33:1-5
   wire [9:0] x;
   // src/FlappySquare/Circuit.hs:33:1-5
@@ -101,61 +110,96 @@ module topEntity
   wire  s;
   // src/FlappySquare/Circuit.hs:33:1-5
   wire [9:0] vgaY_0;
-  // src/FlappySquare.hs:49:1-11
+  // src/FlappySquare.hs:53:1-11
   wire  btn;
-  wire signed [9:0] c$app_arg_7;
-  wire [10:0] c$case_scrut_1;
-  wire signed [31:0] c$case_alt_5;
-  wire signed [31:0] c$case_alt_6;
-  wire signed [31:0] c$case_alt_7;
-  wire signed [31:0] c$case_alt_8;
-  wire  result_6;
-  wire [30:0] c$case_alt_9;
-  // src/FlappySquare.hs:49:1-11
-  wire [8:0] top1;
-  // src/FlappySquare.hs:49:1-11
-  wire [8:0] top2;
-  // src/FlappySquare.hs:49:1-11
-  wire [8:0] bottom1;
-  // src/FlappySquare.hs:49:1-11
+  wire [42:0] c$case_alt_7;
+  wire  result_7;
+  wire  result_8;
+  wire signed [15:0] c$app_arg_7;
+  // src/FlappySquare.hs:53:1-11
+  wire signed [31:0] wild3_0;
+  // src/FlappySquare.hs:53:1-11
+  wire signed [31:0] c$wild3_app_arg_0;
+  // src/FlappySquare.hs:53:1-11
   wire [8:0] bottom2;
+  wire  c$case_alt_8;
+  wire signed [15:0] c$app_arg_8;
+  // src/FlappySquare.hs:53:1-11
+  wire signed [31:0] wild3_1;
+  // src/FlappySquare.hs:53:1-11
+  wire signed [31:0] c$wild3_app_arg_1;
+  // src/FlappySquare.hs:53:1-11
+  wire [8:0] top2;
   wire [10:0] z_0;
-  wire [9:0] result_7;
-  // src/FlappySquare.hs:66:1-6
-  wire [7:0] c$ds6_case_alt_0;
-  // src/FlappySquare.hs:66:1-6
-  wire [17:0] c$ds7_case_alt_0;
-  wire [23:0] result_8;
-  // src/FlappySquare.hs:66:1-6
-  wire [9:0] ds5_0;
-  // src/FlappySquare.hs:66:1-6
-  wire [7:0] b_1;
-  // src/FlappySquare.hs:66:1-6
-  wire [17:0] ds7_0;
-  wire [10:0] z_1;
   wire [9:0] result_9;
-  // src/FlappySquare.hs:66:1-6
-  wire [7:0] c$ds6_case_alt_1;
-  // src/FlappySquare.hs:66:1-6
-  wire [17:0] c$ds7_case_alt_1;
+  // src/FlappySquare.hs:70:1-6
+  wire [7:0] c$ds6_case_alt_0;
+  // src/FlappySquare.hs:70:1-6
+  wire [17:0] c$ds7_case_alt_0;
   wire [23:0] result_10;
-  // src/FlappySquare.hs:66:1-6
+  // src/FlappySquare.hs:70:1-6
+  wire [9:0] ds5_0;
+  // src/FlappySquare.hs:70:1-6
+  wire [7:0] b_1;
+  // src/FlappySquare.hs:70:1-6
+  wire [17:0] ds7_0;
+  wire  result_11;
+  wire signed [15:0] c$app_arg_9;
+  // src/FlappySquare.hs:53:1-11
+  wire signed [31:0] wild3_2;
+  // src/FlappySquare.hs:53:1-11
+  wire signed [31:0] c$wild3_app_arg_2;
+  // src/FlappySquare.hs:53:1-11
+  wire [8:0] bottom1;
+  wire  c$case_alt_9;
+  wire signed [15:0] c$app_arg_10;
+  // src/FlappySquare.hs:53:1-11
+  wire signed [31:0] wild3_3;
+  // src/FlappySquare.hs:53:1-11
+  wire signed [31:0] c$wild3_app_arg_3;
+  // src/FlappySquare.hs:53:1-11
+  wire [8:0] top1;
+  wire [10:0] z_1;
+  wire [9:0] result_12;
+  // src/FlappySquare.hs:70:1-6
+  wire [7:0] c$ds6_case_alt_1;
+  // src/FlappySquare.hs:70:1-6
+  wire [17:0] c$ds7_case_alt_1;
+  wire [23:0] result_13;
+  // src/FlappySquare.hs:70:1-6
   wire [9:0] ds5_1;
-  // src/FlappySquare.hs:66:1-6
+  // src/FlappySquare.hs:70:1-6
   wire [7:0] b_2;
-  // src/FlappySquare.hs:66:1-6
+  // src/FlappySquare.hs:70:1-6
   wire [17:0] ds7_1;
+  wire [10:0] c$case_scrut_1;
+  wire signed [15:0] c$app_arg_11;
+  wire signed [15:0] c$case_alt_10;
+  wire signed [15:0] c$case_alt_11;
+  wire signed [15:0] c$case_alt_12;
+  // src/FlappySquare.hs:53:1-11
+  wire signed [15:0] \x#_0 ;
+  wire signed [15:0] c$app_arg_12;
+  wire signed [31:0] c$app_arg_13;
+  // src/FlappySquare.hs:53:1-11
+  wire signed [15:0] \x#1 ;
   // src/FlappySquare/Circuit.hs:22:1-9
-  reg [30:0] state = {10'sd200,   10'sd0,   10'd0,   1'b0};
+  reg [42:0] state = {16'sd200,   16'sd0,   10'd0,   1'b0};
   wire [10:0] c$app_arg_selection_5;
   wire [10:0] c$bv;
-  wire [1:0] c$i_37;
+  wire [1:0] c$i_35;
   wire [71:0] c$vecFlat;
+  wire signed [31:0] c$tte_rhs;
+  wire signed [31:0] c$tte_rhs_0;
+  wire signed [31:0] c$tte_rhs_1;
+  wire signed [31:0] c$tte_rhs_2;
   wire [10:0] c$bv_0;
-  wire [1:0] c$i_65;
+  wire [1:0] c$i_52;
   wire [71:0] c$vecFlat_0;
+  wire signed [31:0] c$tte_rhs_3;
+  wire signed [31:0] c$tte_rhs_4;
   wire [10:0] c$bv_1;
-  wire [1:0] c$i_80;
+  wire [1:0] c$i_67;
   wire [71:0] c$vecFlat_1;
   wire [26:0] VGA;
   wire [2:0] VGA_0;
@@ -212,9 +256,9 @@ module topEntity
 
   assign c$app_arg_4 = vgaY_0[9:9] ? x_0 : ({9 {1'bx}});
 
-  assign c$case_alt = (((10'd80 <= c$app_arg_3) & (c$app_arg_3 <= 10'd120)) & ((($signed(state[30:21]) - 10'sd20) <= x1_0) & (x1_0 <= ($signed(state[30:21]) + 10'sd20)))) ? {8'd240,
-                                                                                                                                                                              8'd224,
-                                                                                                                                                                              8'd64} : result_0;
+  assign c$case_alt = (((10'd80 <= c$app_arg_3) & (c$app_arg_3 <= 10'd120)) & (c$case_alt_6 & c$case_alt_5)) ? {8'd240,
+                                                                                                                8'd224,
+                                                                                                                8'd64} : result_0;
 
   assign result_0 = (~ ((top <= x1) & (x1 <= bottom))) ? c$case_alt_1 : c$case_alt_0;
 
@@ -237,7 +281,7 @@ module topEntity
 
   assign bottom = result_2[14:6];
 
-  assign x1 = $unsigned(c$x1_app_arg[0+:9]);
+  assign x1 = $unsigned(c$wild3_app_arg[0+:9]);
 
   assign top = result_2[23:15];
 
@@ -251,7 +295,7 @@ module topEntity
 
   assign c$ds6_case_alt = b;
 
-  assign c$i_37 = (ds5[9:8]);
+  assign c$i_35 = (ds5[9:8]);
 
   assign c$vecFlat = {{9'd130,   9'd290},
                       {9'd80,   9'd280},   {9'd60,   9'd270},
@@ -265,7 +309,7 @@ module topEntity
     assign vecArray[(4-1)-i] = c$vecFlat[i*18+:18];
   end
   endgenerate
-  assign c$ds7_case_alt = vecArray[($unsigned({{(32-2) {1'b0}},c$i_37}))];
+  assign c$ds7_case_alt = vecArray[($unsigned({{(32-2) {1'b0}},c$i_35}))];
   // index end
 
   assign result_2 = {ds7[17:9],   ds7[8:0],
@@ -278,16 +322,34 @@ module topEntity
   assign ds7 = ((c$ds6_case_alt[7:6]) == 2'd3) ? c$ds7_case_alt : {9'd0,
                                                                    9'd479};
 
-  assign x1_0 = $signed(c$x1_app_arg[0+:10]);
+  assign c$tte_rhs = (y <= (\x#  + 16'sd20)) ? 32'sd1 : 32'sd0;
 
-  assign c$x1_app_arg = $unsigned({{(32-9) {1'b0}},c$app_arg_4});
+  assign c$case_alt_5 = c$tte_rhs[0];
 
-  assign result_3 = b_0 ? {8'd0,   8'd0,
+  assign c$tte_rhs_0 = ((\x#  - 16'sd20) <= y) ? 32'sd1 : 32'sd0;
+
+  assign c$case_alt_6 = c$tte_rhs_0[0];
+
+  assign y = result_3;
+
+  assign \x#  = $signed(state[42:27]);
+
+  assign result_3 = $signed(c$x1_app_arg);
+
+  // intToInt16 begin
+  assign c$x1_app_arg = wild3;
+  // intToInt16 end
+
+  assign wild3 = $signed(c$wild3_app_arg);
+
+  assign c$wild3_app_arg = $unsigned({{(32-9) {1'b0}},c$app_arg_4});
+
+  assign result_4 = b_0 ? {8'd0,   8'd0,
                            8'd0} : c$case_alt;
 
-  assign result_4 = {result[23:21],
-                     result_3[23:16],   result_3[15:8],
-                     result_3[7:0]};
+  assign result_5 = {result[23:21],
+                     result_4[23:16],   result_4[15:8],
+                     result_4[7:0]};
 
   assign b_0 = ~ result[21:21];
 
@@ -311,7 +373,7 @@ module topEntity
     endcase
   end
 
-  assign result_5 = {result_4,
+  assign result_6 = {result_5,
                      c$app_arg_5 & c$app_arg_6};
 
   assign x = result[19:10];
@@ -334,44 +396,50 @@ module topEntity
 
   assign btn = ((BTN)) == 1'b1;
 
-  assign c$app_arg_7 = btn ? ($signed(state[20:11]) - 10'sd5) : ($signed(state[20:11]) + 10'sd1);
+  assign c$case_alt_7 = state[0:0] ? {16'sd200,
+                                      16'sd0,   10'd0,   1'b0} : {c$case_alt_12,
+                                                                  c$app_arg_11,   c$case_scrut_1[9:0],
+                                                                  ~ result_7};
 
-  assign c$case_scrut_1 = (state[10:1] == 10'd1023) ? {1'b1,
-                                                       10'd0} : {1'b0,   state[10:1] + 10'd1};
+  assign result_7 = (c$case_alt_9 & result_11) ? (c$case_alt_8 & result_8) : 1'b0;
 
-  assign c$case_alt_5 = $unsigned({{(32-9) {1'b0}},top1});
+  assign c$tte_rhs_1 = (\x#_0  <= (c$app_arg_7 - 16'sd20)) ? 32'sd1 : 32'sd0;
 
-  assign c$case_alt_6 = $unsigned({{(32-9) {1'b0}},bottom1});
+  assign result_8 = c$tte_rhs_1[0];
 
-  assign c$case_alt_7 = $unsigned({{(32-9) {1'b0}},top2});
+  // intToInt16 begin
+  assign c$app_arg_7 = wild3_0;
+  // intToInt16 end
 
-  assign c$case_alt_8 = $unsigned({{(32-9) {1'b0}},bottom2});
+  assign wild3_0 = $signed(c$wild3_app_arg_0);
 
-  assign result_6 = (((($signed(c$case_alt_5[0+:10])) + 10'sd20) <= $signed(state[30:21])) & ($signed(state[30:21]) <= (($signed(c$case_alt_6[0+:10])) - 10'sd20))) ? (((($signed(c$case_alt_7[0+:10])) + 10'sd20) <= $signed(state[30:21])) & ($signed(state[30:21]) <= (($signed(c$case_alt_8[0+:10])) - 10'sd20))) : 1'b0;
-
-  assign c$case_alt_9 = state[0:0] ? {10'sd200,
-                                      10'sd0,   10'd0,
-                                      1'b0} : {$signed(state[30:21]) + ($signed(state[20:11]) >>> (32'sd3)),
-                                               c$app_arg_7,   c$case_scrut_1[9:0],
-                                               ~ result_6};
-
-  assign top1 = result_8[23:15];
-
-  assign top2 = result_10[23:15];
-
-  assign bottom1 = result_8[14:6];
+  assign c$wild3_app_arg_0 = $unsigned({{(32-9) {1'b0}},bottom2});
 
   assign bottom2 = result_10[14:6];
 
-  assign z_0 = 10'd80 + state[10:1];
+  assign c$tte_rhs_2 = ((c$app_arg_8 + 16'sd20) <= \x#_0 ) ? 32'sd1 : 32'sd0;
+
+  assign c$case_alt_8 = c$tte_rhs_2[0];
+
+  // intToInt16 begin
+  assign c$app_arg_8 = wild3_1;
+  // intToInt16 end
+
+  assign wild3_1 = $signed(c$wild3_app_arg_1);
+
+  assign c$wild3_app_arg_1 = $unsigned({{(32-9) {1'b0}},top2});
+
+  assign top2 = result_10[23:15];
+
+  assign z_0 = 10'd120 + state[10:1];
 
   assign c$bv_0 = (z_0 - 11'd1024);
 
-  assign result_7 = (z_0 >= 11'd1024) ? (c$bv_0[0+:10]) : (z_0[0+:10]);
+  assign result_9 = (z_0 >= 11'd1024) ? (c$bv_0[0+:10]) : (z_0[0+:10]);
 
   assign c$ds6_case_alt_0 = b_1;
 
-  assign c$i_65 = (ds5_0[9:8]);
+  assign c$i_52 = (ds5_0[9:8]);
 
   assign c$vecFlat_0 = {{9'd130,   9'd290},
                         {9'd80,   9'd280},   {9'd60,   9'd270},
@@ -385,28 +453,56 @@ module topEntity
     assign vecArray_0[(4-1)-i_0] = c$vecFlat_0[i_0*18+:18];
   end
   endgenerate
-  assign c$ds7_case_alt_0 = vecArray_0[($unsigned({{(32-2) {1'b0}},c$i_65}))];
+  assign c$ds7_case_alt_0 = vecArray_0[($unsigned({{(32-2) {1'b0}},c$i_52}))];
   // index end
 
-  assign result_8 = {ds7_0[17:9],   ds7_0[8:0],
-                     c$ds6_case_alt_0[5:0]};
+  assign result_10 = {ds7_0[17:9],   ds7_0[8:0],
+                      c$ds6_case_alt_0[5:0]};
 
-  assign ds5_0 = ((result_7));
+  assign ds5_0 = ((result_9));
 
   assign b_1 = ds5_0[7:0];
 
   assign ds7_0 = ((c$ds6_case_alt_0[7:6]) == 2'd3) ? c$ds7_case_alt_0 : {9'd0,
                                                                          9'd479};
 
-  assign z_1 = 10'd120 + state[10:1];
+  assign c$tte_rhs_3 = (\x#_0  <= (c$app_arg_9 - 16'sd20)) ? 32'sd1 : 32'sd0;
+
+  assign result_11 = c$tte_rhs_3[0];
+
+  // intToInt16 begin
+  assign c$app_arg_9 = wild3_2;
+  // intToInt16 end
+
+  assign wild3_2 = $signed(c$wild3_app_arg_2);
+
+  assign c$wild3_app_arg_2 = $unsigned({{(32-9) {1'b0}},bottom1});
+
+  assign bottom1 = result_13[14:6];
+
+  assign c$tte_rhs_4 = ((c$app_arg_10 + 16'sd20) <= \x#_0 ) ? 32'sd1 : 32'sd0;
+
+  assign c$case_alt_9 = c$tte_rhs_4[0];
+
+  // intToInt16 begin
+  assign c$app_arg_10 = wild3_3;
+  // intToInt16 end
+
+  assign wild3_3 = $signed(c$wild3_app_arg_3);
+
+  assign c$wild3_app_arg_3 = $unsigned({{(32-9) {1'b0}},top1});
+
+  assign top1 = result_13[23:15];
+
+  assign z_1 = 10'd80 + state[10:1];
 
   assign c$bv_1 = (z_1 - 11'd1024);
 
-  assign result_9 = (z_1 >= 11'd1024) ? (c$bv_1[0+:10]) : (z_1[0+:10]);
+  assign result_12 = (z_1 >= 11'd1024) ? (c$bv_1[0+:10]) : (z_1[0+:10]);
 
   assign c$ds6_case_alt_1 = b_2;
 
-  assign c$i_80 = (ds5_1[9:8]);
+  assign c$i_67 = (ds5_1[9:8]);
 
   assign c$vecFlat_1 = {{9'd130,   9'd290},
                         {9'd80,   9'd280},   {9'd60,   9'd270},
@@ -420,27 +516,50 @@ module topEntity
     assign vecArray_1[(4-1)-i_1] = c$vecFlat_1[i_1*18+:18];
   end
   endgenerate
-  assign c$ds7_case_alt_1 = vecArray_1[($unsigned({{(32-2) {1'b0}},c$i_80}))];
+  assign c$ds7_case_alt_1 = vecArray_1[($unsigned({{(32-2) {1'b0}},c$i_67}))];
   // index end
 
-  assign result_10 = {ds7_1[17:9],   ds7_1[8:0],
+  assign result_13 = {ds7_1[17:9],   ds7_1[8:0],
                       c$ds6_case_alt_1[5:0]};
 
-  assign ds5_1 = ((result_9));
+  assign ds5_1 = ((result_12));
 
   assign b_2 = ds5_1[7:0];
 
   assign ds7_1 = ((c$ds6_case_alt_1[7:6]) == 2'd3) ? c$ds7_case_alt_1 : {9'd0,
                                                                          9'd479};
 
-  assign VGA = result_5[27:1];
+  assign c$case_scrut_1 = (state[10:1] == 10'd1023) ? {1'b1,
+                                                       10'd0} : {1'b0,   state[10:1] + 10'd1};
+
+  assign c$app_arg_11 = btn ? c$case_alt_10 : c$case_alt_11;
+
+  assign c$case_alt_10 = $signed((\x#1  - 16'sd5));
+
+  assign c$case_alt_11 = $signed((\x#1  + 16'sd1));
+
+  assign c$case_alt_12 = $signed((\x#_0  + c$app_arg_12));
+
+  assign \x#_0  = $signed(state[42:27]);
+
+  // intToInt16 begin
+  assign c$app_arg_12 = (c$app_arg_13 >>> 32'sd3);
+  // intToInt16 end
+
+  // int16ToInt begin
+  assign c$app_arg_13 = \x#1 ;
+  // int16ToInt end
+
+  assign \x#1  = $signed(state[26:11]);
+
+  assign VGA = result_6[27:1];
 
   // register begin
   always @(posedge CLK_25MHZ or  posedge  RESET) begin : state_register
     if ( RESET) begin
-      state <= {10'sd200,   10'sd0,   10'd0,   1'b0};
-    end else if (result_5[0:0]) begin
-      state <= c$case_alt_9;
+      state <= {16'sd200,   16'sd0,   10'd0,   1'b0};
+    end else if (result_6[0:0]) begin
+      state <= c$case_alt_7;
     end
   end
   // register end
